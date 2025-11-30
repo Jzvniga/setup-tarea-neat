@@ -82,7 +82,5 @@ const seedAdoptions = async () => {
   }
 }
 
-// Ejecutar el seed si este archivo es ejecutado directamente
-if (import.meta.url === `file://${process.argv[1]}`) {
-  seedAdoptions().then(() => process.exit(0));
-}
+// Ejecutar el seed
+seedAdoptions().then(() => process.exit(0));

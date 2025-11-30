@@ -562,7 +562,9 @@ export async function seedPokemons() {
   }
 }
 
-// Ejecutar el seed si este archivo es ejecutado directamente
-if (import.meta.url === `file://${process.argv[1]}`) {
-  seedPokemons().then(() => process.exit(0));
-}
+// Ejecutar el seed
+seedPokemons().then(() => process.exit(0));
+
+console.log('import.meta.url:', import.meta.url);
+console.log('process.argv[1]:', process.argv[1]);
+console.log('Match:', import.meta.url === `file://${process.argv[1]}`);
